@@ -3,41 +3,41 @@
 𖥂 *THIS IS NEW WHATSAPP ADVANCE BOT BUG CRASHER PLZ DON'T NOT MIS USE𖥂*
 
 
-`faceless is not responsible for your miss use`
+*faceless is not responsible for your miss use*
 
 
 
 
 
-> run this cmd
-> in group
-> bug-gc
+ *run this cmd*
+*in group*
+*bug-gc*
 
 
 
-.
 
-### 1\. ANDROID BUG
 
-### A. VISIBLE BUG – DELAY & CRASH
+*1\. ANDROID BUG*
 
-* .DELAY-DX – Makes WhatsApp experience delays, slow responses, or temporary freezing.
+*A. VISIBLE BUG – DELAY & CRASH*
 
-* .CRASH-WA – Causes WhatsApp to stop responding or close unexpectedly.
+*DELAY-DX – Makes WhatsApp experience delays, slow responses, or temporary freezing*
 
-* .CRASH-MSG – Uses a specially crafted message to trigger WhatsApp errors or crashes.
+*CRASH-WA – Causes WhatsApp to stop responding or close unexpectedly*
 
-* .DELAY-HARD – Causes heavy lag, slow loading, or temporary freezing.
+*CRASH-MSG – Uses a specially crafted message to trigger WhatsApp errors or crashes*
 
-### B. INVISIBLE BUG – HIDDEN DELAY
+*DELAY-HARD – Causes heavy lag, slow loading, or temporary freezing*
 
-* .DELAY-BTN – Targets interactive message buttons and can interfere with message interaction.
+*INVISIBLE BUG – HIDDEN DELAY*
 
-* .DELAY-PURE – Focuses on causing WhatsApp processing delays.
+*DELAY-BTN – Targets interactive message buttons and can interfere with message interaction*
 
-* .DELAY-INVIS – Targets background message processing to cause less noticeable delays.
+*DELAY-PURE – Focuses on causing WhatsApp processing delays*
 
-* .DELAY-ANDRO – Targets Android-specific WhatsApp behaviour.
+*DELAY-INVIS – Targets background message processing to cause less noticeable delays*
+
+*DELAY-ANDRO – Targets Android-specific WhatsApp behaviour*
 
 ### C. VISIBLE BUG – CRASH HOME
 
@@ -86,15 +86,15 @@
 
 
 
->
-> ╭┈〔 *𝙱𝚄𝙶 𝙼𝙴𝙽𝚄* 〕
-> ┆𖤍╭────↯
-> ┃𖤍│  → *𝙱𝚄𝙶 𝙵𝙴𝙰𝚃𝚄𝚁𝙴*
-> ┃𖤍│➣ *.𝙸𝙾𝚂-𝙱𝚄𝙶*
-> ┃𖤍│➣ *.𝙰𝙽𝙳𝚁𝙾-𝙱𝚄𝙶*
-> ┃𖤍│➣ *.𝙶𝚁𝙾𝚄𝙿-𝙱𝚄𝙶*
-> ┆𖤍╰────↯
-> ╰┄┄┄┄┄┄┄┄┄┄┄┄┄〩
+
+╭┈〔 *𝙱𝚄𝙶 𝙼𝙴𝙽𝚄* 〕
+┆𖤍╭────↯
+┃𖤍│  → *𝙱𝚄𝙶 𝙵𝙴𝙰𝚃𝚄𝚁𝙴*
+┃𖤍│➣ *.𝙸𝙾𝚂-𝙱𝚄𝙶*
+┃𖤍│➣ *.𝙰𝙽𝙳𝚁𝙾-𝙱𝚄𝙶*
+┃𖤍│➣ *.𝙶𝚁𝙾𝚄𝙿-𝙱𝚄𝙶*
+  ╰────↯
+╰┄┄┄┄┄┄┄┄┄┄┄┄┄〩
 
 
 
